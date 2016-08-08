@@ -14,3 +14,9 @@ Welcome to the CSharp_Weather wiki!
                     label10.Text = weather.weatherinfo.CityName + "  ( " + weather.weatherinfo.CountryCode+" )";
                 }
             }
+
+
+You may use this units:
+Weather.Celsius
+Weather.Kelvin
+Weather.Fahrenheit
