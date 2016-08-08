@@ -16,7 +16,7 @@ Welcome to the CSharp_Weather wiki!
             }
 
 
-You may use this units:
-Weather.Celsius
-Weather.Kelvin
+You may use this units:<br>
+Weather.Celsius<br>
+Weather.Kelvin<br>
 Weather.Fahrenheit
