@@ -39,14 +39,15 @@ using CSharp_Weather;
 
 ### Functions:
 
-bool GetWeather(string CityName) = loads weather by city name
-bool GetWeather(float Latitude, float Longtitude) = loads weather by geographic coordinates.
-bool GetWeather(int CityID)  = loads weather by city ID
+bool GetWeather(string CityName) = loads weather by city name<br>
+bool GetWeather(float Latitude, float Longtitude) = loads weather by geographic coordinates.<br>
+bool GetWeather(int CityID)  = loads weather by city ID<br>
 
-string UnitSymbol() = return unit symbol
-string GetCountry() = return current pc Country English name
-//You may use: weather.GetWeather(weather.GetCountry()) = return capital city weather of your country
+string UnitSymbol() = return unit symbol<br>
+string GetCountry() = return current pc Country English name<br>
+_//You may use: weather.GetWeather(weather.GetCountry()) = return capital city weather of your country_<br>
 
-bool GetWeatherIsSuccessful() = return true if is successful
+bool GetWeatherIsSuccessful() = return true if is successful<br>
+string GetCountry() = Return Country English name <br>
 
-void SetLanguage(string CountryCode,bool SetCustomLanguage) = Set language
+void SetLanguage(string CountryCode,bool SetCustomLanguage) = Set language<br>
