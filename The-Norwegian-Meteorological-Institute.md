@@ -4,13 +4,6 @@
 
 ### Example
 
-using CSharp_Weather;
-using System;
-using System.Windows.Forms;
-
-namespace WeatherApplication
-{
-
     public partial class Form1 : Form
     {
 
@@ -40,7 +33,13 @@ namespace WeatherApplication
             
         }
 
-
     }
-}
+
+
+### Functions:
+
+Bitmap GetIcon(int night) = Get current weather icon<br>
+bool GetWeatherData(string latitude, string longtitude) = Read weather data from The Norwegian Meteorological Institute<br>
+bool GetWeatherData(float latitude, float longtitude) = Read weather data from The Norwegian Meteorological Institute<br>
+string GetTemperatureInUnits(int Unit) = Returns temperature in specific units<br>
 
