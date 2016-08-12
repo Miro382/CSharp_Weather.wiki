@@ -5,11 +5,6 @@
 ### Example:
 
 using CSharp_Weather;
-using System;
-using System.Windows.Forms;
-
-namespace WeatherApplication
-{
 
     public partial class Form1 : Form
     {
@@ -37,8 +32,21 @@ namespace WeatherApplication
             }
 
         }
-
-
-
     }
-}
+
+
+
+
+### Functions:
+
+bool GetWeather(string CityName) = loads weather by city name
+bool GetWeather(float Latitude, float Longtitude) = loads weather by geographic coordinates.
+bool GetWeather(int CityID)  = loads weather by city ID
+
+string UnitSymbol() = return unit symbol
+string GetCountry() = return current pc Country English name
+//You may use: weather.GetWeather(weather.GetCountry()) = return capital city weather of your country
+
+bool GetWeatherIsSuccessful() = return true if is successful
+
+void SetLanguage(string CountryCode,bool SetCustomLanguage) = Set language
